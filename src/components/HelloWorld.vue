@@ -7,7 +7,7 @@ const message = defineModel('message');
     <p>Kindcomponent</p>
     <label>Pas het bericht aan:</label>
     <input type="text" v-model="message" />
-    <p>Huidig bericht: {{ message }}</p>
+    <p>bericht in kind: {{ message }}</p>
   </div>
 </template>
           
